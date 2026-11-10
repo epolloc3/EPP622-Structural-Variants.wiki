@@ -24,12 +24,7 @@ nano fastplong.qsh
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-# Run fastplong on each of two sequence sets
-fastplong \
-  --in /lustre/isaac24/proj/UTK0505/module3_data/AppSpring2.fq.gz \
-  --out AppSpring2.trimmed.fq.gz \
-  --html AppSpring2.trimmed.html \
-  --thread 10
+# Run fastplong on sequence sets
 fastplong \
   --in /lustre/isaac24/proj/UTK0505/module3_data/CherBrave3.fq.gz \
   --out CherBrave3.trimmed.fq.gz \
