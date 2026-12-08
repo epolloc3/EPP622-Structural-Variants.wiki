@@ -101,3 +101,14 @@ scp epolloc3@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/epolloc3/test3/ref
 scp epolloc3@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/epolloc3/test3/03_cutesv/CherBrave3.vcf .
 
 ```
+Next, Lets subset chromosome 9 from the vcf file and evaluate the SVs called: 
+
+```
+grep -E "^#^|AppSpring_1.0.0_Hap1_Chr09\s" CherBrave3.vcf > CherBrave3.Chr09_only.vcf
+SURVIVOR stats CherBrave3.Chr09_only.vcf -1 -1 -1 CherBrave3.Chr09_only.vcf.stats.txt
+```
+Here is the output table for the Varient calls of the subset on only chromosome 9: 
+
+Tot |	DEL |	DUP |	INS|	INV |	TRA
+--|--|--|--|--|--|
+6038 |	3349 |	13 |	2573 |	19 |	84
